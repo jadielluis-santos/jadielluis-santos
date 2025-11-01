@@ -39,10 +39,11 @@ Estas são as áreas onde estou focando e aplicando conhecimento:
 Explore meus repositórios para ver meu progresso:
 
 * **Análise de Dados (Ativo):** [Análise de Vendas com Pandas e Filtros Condicionais](https://github.com/jadielluis-santos/analise-dados-python)
-* 
-  **Relatório Técnico (ETL):** [Código Python de Limpeza e Integração de Dados](./scripts/etl_dados.py)
-  
-  **Análise e Visualização (EDA):** [Notebook Jupyter com KPIs e Gráficos](./scripts/analise_exploratoria.ipynb)
+
+Esta seção contém links diretos para a documentação e os scripts desenvolvidos:
+
+1.  **Relatório Técnico (ETL):** [Código Python de Limpeza e Integração de Dados](./scripts/etl_dados.py)
+2.  **Análise e Visualização (EDA):** [Notebook Jupyter com KPIs e Gráficos](./scripts/analise_exploratoria.ipynb)
 
 ---
 
