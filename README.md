@@ -42,8 +42,8 @@ Explore meus repositórios para ver meu progresso:
 
 Esta seção contém links diretos para a documentação e os scripts desenvolvidos:
 
-1.  **Relatório Técnico (ETL):** [Código Python de Limpeza e Integração de Dados](./scripts/etl_dados.py)
-2.  **Análise e Visualização (EDA):** [Notebook Jupyter com KPIs e Gráficos](./scripts/analise_exploratoria.ipynb)
+1.  **Relatório Técnico (ETL):** [Código Python de Limpeza e Integração de Dados](https://github.com/jadielluis-santos/Analise-Desempenho-Vendas/blob/main/scripts/etl_dados.py)
+2.  **Análise e Visualização (EDA):** [Notebook Jupyter com KPIs e Gráficos](https://github.com/jadielluis-santos/Analise-Desempenho-Vendas/blob/main/scripts/analise_exploratoria.ipynb)
 
 ---
 
