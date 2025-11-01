@@ -39,7 +39,7 @@ Estas são as áreas onde estou focando e aplicando conhecimento:
 Explore meus repositórios para ver meu progresso:
 
 * **Análise de Dados (Ativo):** [Análise de Vendas com Pandas e Filtros Condicionais](https://github.com/jadielluis-santos/analise-dados-python)
-* **Primeiros Passos em Python:** [Exercícios Básicos de Python](https://github.com/jadielluis-santos/python-treino)
+* **Análise de Vendas:** [Exercícios Básicos de Python](https://github.com/jadielsantos/analise-de-vendas)
 
 ---
 
