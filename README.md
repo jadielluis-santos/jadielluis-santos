@@ -45,7 +45,7 @@ Esta seção contém links diretos para a documentação e os scripts desenvolvi
 1.  **Relatório Técnico (ETL):** [Código Python de Limpeza e Integração de Dados](https://github.com/jadielluis-santos/Analise-Desempenho-Vendas/blob/main/scripts/etl_dados.py)
 2.  **Análise e Visualização (EDA):** [Notebook Jupyter com KPIs e Gráficos](https://github.com/jadielluis-santos/Analise-Desempenho-Vendas/blob/main/scripts/analise_exploratoria.ipynb)
 
-## 📊 VISUALIZAÇÃO DO DASHBOARD EXECUTIVO
+## VISUALIZAÇÃO DO DASHBOARD EXECUTIVO
 
 O Dashboard interativo do Power BI foi publicado na Web, permitindo a exploração dinâmica dos KPIs, Sazonalidade e Ranking Regional.
 
