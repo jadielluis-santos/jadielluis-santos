@@ -1,62 +1,20 @@
-# Jadiel Santos | Data Analyst & Developer in Training
+Jadiel Santos
 
-Olá! Eu sou Jadiel Santos, um profissional focado em transição de carreira para as áreas de **Análise de Dados, Business Intelligence (BI)** e **Automação com Inteligência Artificial**.
+Analista de Supply Chain e Dados | Power BI · Excel · Python · SQL · VBA · Power Automate | Automação com IA
 
-Meu objetivo é utilizar **Python** e ferramentas de BI para transformar dados brutos em *insights* acionáveis.
+Trabalho com logística e supply chain desde 2016 (DHL Supply Chain, Mercado Livre, Ligga) e uso dados e automação para resolver problemas da operação: menos trabalho manual, mais visibilidade de custo e de prazo.
 
----
+Aqui ficam os projetos que construí para praticar e para mostrar como trabalho. Todos usam dados fictícios ou sintéticos.
 
-## Minha Abordagem com Tecnologia (AI-Assisted)
+Projetos
+Projeto	O que resolve	Ferramentas
+Comparador de compras e estoque	Histórico de pedidos, diferença de preço entre fornecedores, oscilação de preço e alertas de estoque num só painel	HTML, JavaScript, PDF.js, desenvolvido com apoio de IA (Claude)
+Análise de desempenho de vendas	Receita, margem e metas de um varejo de eletrônicos: ETL de 4 bases, análise exploratória e dashboard	Python (Pandas, Matplotlib, Seaborn), Power BI
+Análise de vendas com Python e SQL	Primeiros estudos: agrupamentos, médias e consultas SQL a partir do Python	Python, Pandas, SQLite, Matplotlib
+Ferramentas
+Dados e BI: Power BI (DAX, Power Query), Excel avançado, SQL, Python (Pandas)
+Automação: VBA, Power Automate, IA generativa (Claude, Gemini, ChatGPT) para desenvolver e documentar
+Sistemas de operação: SAP (MM/WM), TOTVS Protheus, WMS, TMS
+Contato
 
-Estou acelerando meu aprendizado e desenvolvimento técnico utilizando **IA Conversacional** (como ChatGPT/Gemini) para otimizar código, depuração e documentação.
-
-### Minhas Skills Chave Atuais
-
-Estas são as áreas onde estou focando e aplicando conhecimento:
-
-**IA & Automação:**
-* AI-Assisted Development
-* Generative AI Tools
-* Prompt Engineering
-* Conversational AI
-
-**Desenvolvimento & Dados:**
-* Python (Programming Language)
-* SQL & Microsoft SQL Server
-* Git & GitHub (Version Control)
-* VS Code
-
-**Análise & BI:**
-* Data Analysis
-* Business Intelligence (BI)
-* Microsoft Power BI
-* Data Visualization
-
----
-
-## Projetos em Destaque
-
-Explore meus repositórios para ver meu progresso:
-
-* **Análise de Dados (Ativo):** [Análise de Vendas com Pandas e Filtros Condicionais](https://github.com/jadielluis-santos/analise-dados-python)
-
-Esta seção contém links diretos para a documentação e os scripts desenvolvidos:
-
-1.  **Relatório Técnico (ETL):** [Código Python de Limpeza e Integração de Dados](https://github.com/jadielluis-santos/Analise-Desempenho-Vendas/blob/main/scripts/etl_dados.py)
-2.  **Análise e Visualização (EDA):** [Notebook Jupyter com KPIs e Gráficos](https://github.com/jadielluis-santos/Analise-Desempenho-Vendas/blob/main/scripts/analise_exploratoria.ipynb)
-
-## VISUALIZAÇÃO DO DASHBOARD EXECUTIVO
-
-O Dashboard interativo do Power BI foi publicado na Web, permitindo a exploração dinâmica dos KPIs, Sazonalidade e Ranking Regional.
-
-Acesse o **Dashboard Interativo** para explorar os resultados ao vivo:
-
-[ACESSE O DASHBOARD PUBLICADO AQUI](https://app.powerbi.com/view?r=eyJrIjoiNGJjMGM5NzktZjhlYy00MTY1LWJkOTYtM2RkYzM2ZjQyNzVlIiwidCI6ImIwZTczMzVmLWZkMWYtNDZhZC05OGM3LTU1ZTZlNGUyMjJlYSJ9)
-
----
----
-
-*Fique à vontade para conectar-se comigo no LinkedIn!*
-[linkedin.com/in/jadielsantos95/]
-
-*E veja meu código em ação no GitHub: [https://github.com/jadielluis-santos]*
+LinkedIn · jadiel.luis@hotmail.com · Maringá, PR · disponível para trabalho remoto
